@@ -19,8 +19,9 @@
     <assertj.version>3.26.3</assertj.version>
     <log4j.version>2.24.3</log4j.version>
     <sonar.host.url>http://20.244.25.134:9000/</sonar.host.url>
-    <sonar.login>maven</sonar.login>
-    <sonar.password>Admin@123456</sonar.password> 
+    <sonar.token>squ_9a696207606fe122fdd1e54f79a76e8eb8c5381f</sonar.token>
+    <!-- <sonar.login>maven</sonar.login>
+    <sonar.password>Admin@123456</sonar.password>  -->
   </properties>
 
   <dependencies>
