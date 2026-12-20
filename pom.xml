@@ -18,8 +18,8 @@
     <junit.version>5.11.4</junit.version>
     <assertj.version>3.26.3</assertj.version>
     <log4j.version>2.24.3</log4j.version>
-    <sonar.host.url>http://98.70.25.134:9000/</sonar.host.url>
-    <sonar.token>squ_fd1a57965566aedb009791c8768a9ea8267a9537</sonar.token>
+    <!-- <sonar.host.url>http://98.70.25.134:9000/</sonar.host.url>
+    <sonar.token>squ_fd1a57965566aedb009791c8768a9ea8267a9537</sonar.token> -->
     <!-- <sonar.login>maven</sonar.login>
     <sonar.password>Admin@123456</sonar.password>  -->
   </properties>
