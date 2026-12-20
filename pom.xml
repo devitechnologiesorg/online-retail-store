@@ -5,7 +5,7 @@
 
   <groupId>com.devitechnoglogies.online-retail-store</groupId>
   <artifactId>online-retail-store</artifactId>
-  <version>1.0.1-SNAPSHOT</version>
+  <version>1.0.2-SNAPSHOT</version>
   <packaging>war</packaging>
 
   <name>online-retail-store</name>
